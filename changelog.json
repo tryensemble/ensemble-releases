@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.18",
+      "date": "2026-12-03",
+      "beta": true,
+      "changes": [
+        {
+          "id": "cloud-threads-reconnect-after-network-drop",
+          "kind": "fixed",
+          "title": "Cloud threads reconnect when your internet comes back",
+          "body": "A thread in a cloud sandbox picks up again within seconds of a dropped connection, and its previews and ports on this Mac keep working."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.16",
       "date": "2026-11-27",
       "beta": true,
