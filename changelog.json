@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.19",
+      "date": "2026-12-03",
+      "beta": true,
+      "changes": [
+        {
+          "id": "antigravity-gemini-4-neon",
+          "kind": "new",
+          "title": "Antigravity is back, with Gemini 4 Neon",
+          "body": "Ensemble installs it for you: add your Google accounts in Settings › Agents, and its sessions run on this Mac."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.18",
       "date": "2026-12-03",
       "beta": true,
