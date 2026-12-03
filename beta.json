@@ -1,35 +1,35 @@
 {
-  "version": "0.3.3-beta.18",
+  "version": "0.3.3-beta.19",
   "notes": "",
-  "pub_date": "2026-12-03T10:30:38.146Z",
+  "pub_date": "2026-12-03T19:48:20.753Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWmlJYlFtVXVWd1A1YTJSbXNHYWtaelorRUEvTnJzeTh4UEhGMHNQWVB1bXVSZk90VGNCeWtJanpyTjlQcHBrVGJCUDRlVEwwT0FMbncvZzcrY2cwVEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkzNTk1CWZpbGU6RW5zZW1ibGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4zLWJldGEuMTgKY0thOUljOWFxRXdyZ3o5Z3o2d3E0KzhJZFdIeW5oRkJKeUxBRTJCL04vQ3hFekozRDdJNHhYd0FockdTWnI4VGRqR05JZTFMVnNyd0MzZHBZZEF4Q3c9PQo=",
-      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.18/Ensemble_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWm9qVzZjRkxBc0tlOU1YY2hoNFViTFMxQ0t6cGMwanpxUEZRS3VaRUwremYwc2NxUk9qajl4N0RhTHlrc3FjOTBMVlJreFhVQnBYWFZYVExXM2FxS2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2NTg4CWZpbGU6RW5zZW1ibGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4zLWJldGEuMTkKRUZoYlVJZ2ZENm1Ed0RUS0I3Wmk2b3EwYVBveUVpT1N3M1dIYldZZS92aVI0aC9pelNadEVKZGZaTjJPRWJQZHdDL2wwNHVzN3BLUzZ2M1oySWlzQkE9PQo=",
+      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.19/Ensemble_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWmlJYlFtVXVWd1A1YTJSbXNHYWtaelorRUEvTnJzeTh4UEhGMHNQWVB1bXVSZk90VGNCeWtJanpyTjlQcHBrVGJCUDRlVEwwT0FMbncvZzcrY2cwVEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkzNTk1CWZpbGU6RW5zZW1ibGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4zLWJldGEuMTgKY0thOUljOWFxRXdyZ3o5Z3o2d3E0KzhJZFdIeW5oRkJKeUxBRTJCL04vQ3hFekozRDdJNHhYd0FockdTWnI4VGRqR05JZTFMVnNyd0MzZHBZZEF4Q3c9PQo=",
-      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.18/Ensemble_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWm9qVzZjRkxBc0tlOU1YY2hoNFViTFMxQ0t6cGMwanpxUEZRS3VaRUwremYwc2NxUk9qajl4N0RhTHlrc3FjOTBMVlJreFhVQnBYWFZYVExXM2FxS2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2NTg4CWZpbGU6RW5zZW1ibGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4zLWJldGEuMTkKRUZoYlVJZ2ZENm1Ed0RUS0I3Wmk2b3EwYVBveUVpT1N3M1dIYldZZS92aVI0aC9pelNadEVKZGZaTjJPRWJQZHdDL2wwNHVzN3BLUzZ2M1oySWlzQkE9PQo=",
+      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.19/Ensemble_aarch64.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWnVpOTdCRzErd3BsMkRsRjRtLzZ5MGttaGE2cXZlSUxFUE5QSG9SbklHMXpzNHZjVXMybU5SMzVMYlhPVlpsdjUzTjg1cUR6MExJZUtSQ3VNY2E4bndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkzNTcxCWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4zLWJldGEuMTgKNDZyalFWTE4xRUhIeGRnQ2libm9KWW43UC9YZi9CWHFXR2NsWGlZejAxMWsrUnd6Rjg0NEdOWC9VakF5VTIydW9ITGhQV2ZnczY2UVV0TFYwZlRhRFE9PQo=",
-      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.18/Ensemble_0.3.3-beta.18_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWmdYelAwZEdnMERRV01KNlVqQzRGRExLcU9wdklObVQ4ZWlqci9sZ0xjUVJKbjAya1hLZ1JmS0xCczlzdXl5Q0FKeTJmdHUzc3ZXcXRkWmphV2JJYVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2NjE2CWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4zLWJldGEuMTkKbEJyYVkveXVLWFBnb2lyS3RsZUx1R2NFd3pOY3pSQzVUZWpPc0NMcGk4Q205NjVsM0R1SCtuRXF1M0k5K080MzRIQm52dmVoSDlDSU1xdWpoUk5uRHc9PQo=",
+      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.19/Ensemble_0.3.3-beta.19_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWnVpOTdCRzErd3BsMkRsRjRtLzZ5MGttaGE2cXZlSUxFUE5QSG9SbklHMXpzNHZjVXMybU5SMzVMYlhPVlpsdjUzTjg1cUR6MExJZUtSQ3VNY2E4bndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkzNTcxCWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4zLWJldGEuMTgKNDZyalFWTE4xRUhIeGRnQ2libm9KWW43UC9YZi9CWHFXR2NsWGlZejAxMWsrUnd6Rjg0NEdOWC9VakF5VTIydW9ITGhQV2ZnczY2UVV0TFYwZlRhRFE9PQo=",
-      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.18/Ensemble_0.3.3-beta.18_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWmdYelAwZEdnMERRV01KNlVqQzRGRExLcU9wdklObVQ4ZWlqci9sZ0xjUVJKbjAya1hLZ1JmS0xCczlzdXl5Q0FKeTJmdHUzc3ZXcXRkWmphV2JJYVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2NjE2CWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4zLWJldGEuMTkKbEJyYVkveXVLWFBnb2lyS3RsZUx1R2NFd3pOY3pSQzVUZWpPc0NMcGk4Q205NjVsM0R1SCtuRXF1M0k5K080MzRIQm52dmVoSDlDSU1xdWpoUk5uRHc9PQo=",
+      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.19/Ensemble_0.3.3-beta.19_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWnMzR2pOQk82akhJcG5ibmM1NlF1YW4zZnNXUW0zT1Y4Rm1zSFBNaTFsQTI0ZFY3djAxTk9nTDlCcTkweFh6YitVbXJaRmNOTmhlVkdPUWtNRlZPd1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkzNTcxCWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOF9hbWQ2NC5kZWIJdmVyc2lvbjowLjMuMy1iZXRhLjE4CjhFcXUvZjVFQ3I3MCtsTHliT2E4VTR2SEFNSktmZzVXaU0rNE50aEphYTdrUHZ3VUpKQ1BaYzNyNm9mYXZ1Q01hYXFjL29kOHNIZ0JNMUUvTjIzdUFBPT0K",
-      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.18/Ensemble_0.3.3-beta.18_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWnNWNVpVSk9QYWRURUNTZ1pyQ3c2STd4UDdTSjl2VXdRMEFJRUQyQkhQanRYWEFROWgxQjRRWWNWWTk5TXRSWEM2ZldYcUQ3Y0RnYTBSZ05mME5ZRkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2NjE1CWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOV9hbWQ2NC5kZWIJdmVyc2lvbjowLjMuMy1iZXRhLjE5CnY1NysyV1VuVjRMNUs2ZmEyKzV6WDQ2L2krOHhSd1B3UG5yanpLRmpoUFh6UURINzBaSENMell3UXdnbmNRanFjSkl3WFFzR1p5WXQ1S3lRK3VHdUNnPT0K",
+      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.19/Ensemble_0.3.3-beta.19_amd64.deb"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWm14ellvM3NkbWEzY2tlNUZJZ2RJcXpsdUFmZXBOWWFtV1diWlNvOTRvZmtFQVkrakdjU3VLSVEwdVZMTytoYmRaUXY4T05LeVh6d1dOMFRaVDhNSFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkzNzcyCWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjMtYmV0YS4xOApBM1ZTcEIvdlJjenAxbE5ZaW5NcklnWGt3K0FNNlp2Y2NwYU9BUk9KVFRKdE5jUFU0RHRWSWt4NDViRDJzekVoL3MrcXIxaDJVa2RpSlBiMTgvaXpBZz09Cg==",
-      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.18/Ensemble_0.3.3-beta.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWmxhQmRWRE91eTgzYTkwQkxOdzR4WVlGSzZITkNTMU82SWQ0UUczTkZzZUlvbFBYYTE4OWhjd3F4R0NhdzU4NXdCRDZQd2pOdnQ2SVlEZVJXbTJBSmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI3MTUzCWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjMtYmV0YS4xOQo2TVBLc0E5dEVCbFpWVnhwMlErQ0NPamR6MSttdmRadVVTS243Q2RlbHduc1FFeWVWK0JuYkQ5YlJLM0pQMlFsKzUwcmVIb0I2VWJ0VXJ5aTZ3K0xEQT09Cg==",
+      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.19/Ensemble_0.3.3-beta.19_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWm14ellvM3NkbWEzY2tlNUZJZ2RJcXpsdUFmZXBOWWFtV1diWlNvOTRvZmtFQVkrakdjU3VLSVEwdVZMTytoYmRaUXY4T05LeVh6d1dOMFRaVDhNSFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkzNzcyCWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjMtYmV0YS4xOApBM1ZTcEIvdlJjenAxbE5ZaW5NcklnWGt3K0FNNlp2Y2NwYU9BUk9KVFRKdE5jUFU0RHRWSWt4NDViRDJzekVoL3MrcXIxaDJVa2RpSlBiMTgvaXpBZz09Cg==",
-      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.18/Ensemble_0.3.3-beta.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYVJxNEhULzBhWmxhQmRWRE91eTgzYTkwQkxOdzR4WVlGSzZITkNTMU82SWQ0UUczTkZzZUlvbFBYYTE4OWhjd3F4R0NhdzU4NXdCRDZQd2pOdnQ2SVlEZVJXbTJBSmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI3MTUzCWZpbGU6RW5zZW1ibGVfMC4zLjMtYmV0YS4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjMtYmV0YS4xOQo2TVBLc0E5dEVCbFpWVnhwMlErQ0NPamR6MSttdmRadVVTS243Q2RlbHduc1FFeWVWK0JuYkQ5YlJLM0pQMlFsKzUwcmVIb0I2VWJ0VXJ5aTZ3K0xEQT09Cg==",
+      "url": "https://github.com/tryensemble/ensemble-releases/releases/download/v0.3.3-beta.19/Ensemble_0.3.3-beta.19_x64-setup.exe"
     }
   }
 }
