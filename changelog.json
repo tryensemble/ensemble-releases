@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.20",
+      "date": "2026-12-04",
+      "beta": true,
+      "changes": [
+        {
+          "id": "btw-opens-a-chat-beside",
+          "kind": "improved",
+          "title": "/btw opens a full chat beside the one you're in",
+          "body": "It starts from the same conversation and can change files, ask you questions and start sub-threads, like any other chat."
+        },
+        {
+          "id": "antigravity-google-sign-in-works",
+          "kind": "fixed",
+          "title": "Adding a Google account for Antigravity works",
+          "body": "Signing in from Settings › Agents keeps the account, and its chats run on it rather than on this Mac's own sign-in."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.19",
       "date": "2026-12-03",
       "beta": true,
