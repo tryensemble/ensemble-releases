@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.21",
+      "date": "2026-12-10",
+      "beta": true,
+      "changes": [
+        {
+          "id": "calmer-easier-to-read-chat",
+          "kind": "improved",
+          "title": "A calmer chat that's easier to read",
+          "body": "The background is gone, replies are larger with more room between lines, the chat is wider, and a finished turn says how long it worked."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.20",
       "date": "2026-12-04",
       "beta": true,
