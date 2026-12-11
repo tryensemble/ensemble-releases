@@ -1,10 +1,28 @@
 {
   "versions": [
     {
-      "version": "0.3.3-beta.22",
+      "version": "0.3.3-beta.23",
       "date": "2026-12-11",
       "beta": true,
       "changes": [
+        {
+          "id": "agent-offers-to-archive-its-thread",
+          "kind": "new",
+          "title": "An agent can offer to archive its thread",
+          "body": "When its work is done, it asks above the message box: Archive with Enter, or Keep with Esc."
+        },
+        {
+          "id": "agents-put-a-thread-under-another",
+          "kind": "new",
+          "title": "Ask an agent to put a thread under another",
+          "body": "It lists the thread under the one you name in the sidebar, or on its own again."
+        },
+        {
+          "id": "started-threads-go-to-working-with-their-starter",
+          "kind": "improved",
+          "title": "Threads an agent started go to Working with their starter",
+          "body": "They stay folded under it there, and Working's heading turns amber when one of them asks you something."
+        },
         {
           "id": "started-threads-stay-with-their-starter",
           "kind": "improved",
