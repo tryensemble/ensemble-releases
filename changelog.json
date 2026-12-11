@@ -1,10 +1,28 @@
 {
   "versions": [
     {
-      "version": "0.3.3-beta.21",
-      "date": "2026-12-10",
+      "version": "0.3.3-beta.22",
+      "date": "2026-12-11",
       "beta": true,
       "changes": [
+        {
+          "id": "started-threads-stay-with-their-starter",
+          "kind": "improved",
+          "title": "Threads an agent starts stay with the thread that started them",
+          "body": "They sit under it in the sidebar and fold away with a click, and each session is one line with its state as an icon."
+        },
+        {
+          "id": "choose-the-login-a-chat-runs-on",
+          "kind": "improved",
+          "title": "Choose the login a chat runs on",
+          "body": "Pick Automatic or one of your logins in the usage popover, before a thread starts or partway through."
+        },
+        {
+          "id": "cloud-sandboxes-download-at-full-speed",
+          "kind": "improved",
+          "title": "Cloud sandboxes download at full speed",
+          "body": "Installing tools and agents in a cloud sandbox is much faster, and Antigravity runs in cloud sandboxes too."
+        },
         {
           "id": "calmer-easier-to-read-chat",
           "kind": "improved",
