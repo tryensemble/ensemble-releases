@@ -1,6 +1,30 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.24",
+      "date": "2026-12-15",
+      "beta": true,
+      "changes": [
+        {
+          "id": "agents-show-their-work",
+          "kind": "new",
+          "title": "Agents show their work as pictures, videos and code",
+          "body": "They can record the app with captions, a voice-over and the mouse, and you can pin notes on any picture or frame for them."
+        },
+        {
+          "id": "project-rail",
+          "kind": "new",
+          "title": "Switch projects from a rail beside the sidebar",
+          "body": "Home shows every project's sessions, and a session's header is one line."
+        },
+        {
+          "id": "gpt-6-3-astra",
+          "kind": "new",
+          "title": "GPT-6.3-Astra for Codex"
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.23",
       "date": "2026-12-11",
       "beta": true,
