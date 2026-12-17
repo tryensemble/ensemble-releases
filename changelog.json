@@ -1,6 +1,31 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.25",
+      "date": "2026-12-17",
+      "beta": true,
+      "changes": [
+        {
+          "id": "switch-agents-in-chat",
+          "kind": "new",
+          "title": "Switch agents and models mid-chat",
+          "body": "Hand off between Claude Code, Codex and Antigravity without opening a new tab, and Retry picks up any account or model change you made."
+        },
+        {
+          "id": "session-file-downloads",
+          "kind": "new",
+          "title": "Browse and download files from a session",
+          "body": "Open Files from the session header, filter by changed files, and save individual files or batches straight to your computer."
+        },
+        {
+          "id": "live-working-header-and-faster-start",
+          "kind": "improved",
+          "title": "A calmer live chat and faster session start",
+          "body": "Steps fold under a live Working header while an agent works, images load cleanly without jumping, and new Mac sessions start straight away."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.24",
       "date": "2026-12-15",
       "beta": true,
