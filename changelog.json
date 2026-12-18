@@ -1,10 +1,28 @@
 {
   "versions": [
     {
-      "version": "0.3.3-beta.25",
-      "date": "2026-12-17",
+      "version": "0.3.3-beta.26",
+      "date": "2026-12-18",
       "beta": true,
       "changes": [
+        {
+          "id": "agents-suggest-next-steps",
+          "kind": "new",
+          "title": "Agents suggest what to do next",
+          "body": "After a reply an agent can line up a few options under it: pick one with a click or ⌥1–4 and it's sent as your message."
+        },
+        {
+          "id": "threads-use-mac-apps-in-the-background",
+          "kind": "new",
+          "title": "Threads on this Mac can use its apps",
+          "body": "An agent can read, click and type in your Mac's apps in the background, with a cursor of its own, while your pointer and the app in front stay yours."
+        },
+        {
+          "id": "sidebar-on-the-right",
+          "kind": "new",
+          "title": "Put the sidebar on the right",
+          "body": "A setting moves the sidebar to the right side of the window."
+        },
         {
           "id": "switch-agents-in-chat",
           "kind": "new",
@@ -15,7 +33,25 @@
           "id": "session-file-downloads",
           "kind": "new",
           "title": "Browse and download files from a session",
-          "body": "Open Files from the session header, filter by changed files, and save individual files or batches straight to your computer."
+          "body": "Open All files in the side panel, filter by changed files, and save individual files or batches straight to your computer."
+        },
+        {
+          "id": "pictures-inside-replies",
+          "kind": "improved",
+          "title": "Pictures sit where the reply talks about them",
+          "body": "Pictures and videos an agent shows appear in place in its reply, not piled up at the end."
+        },
+        {
+          "id": "pinned-projects-in-the-rail",
+          "kind": "improved",
+          "title": "Pin your projects to the rail",
+          "body": "The rail beside the sidebar shows the projects you pin, with a count of what needs you on each, and finds the others in a search."
+        },
+        {
+          "id": "open-at-first-unread-turn",
+          "kind": "improved",
+          "title": "Chats open where you left off",
+          "body": "Opening a chat with something new lands on the first turn you haven't read."
         },
         {
           "id": "live-working-header-and-faster-start",
