@@ -1,16 +1,35 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.27",
+      "date": "2026-12-21",
+      "beta": true,
+      "changes": [
+        {
+          "id": "edit-how-agents-reply",
+          "kind": "new",
+          "title": "Choose how agents write their replies",
+          "body": "How a reply ends and what it shows are now part of each agent's instructions in Settings › Agents, so you can rewrite them."
+        },
+        {
+          "id": "new-sessions-remember-the-machine",
+          "kind": "improved",
+          "title": "New sessions remember where they run",
+          "body": "The machine and sandbox size you pick stay for the next sessions, and resting on a project in the rail shows its sessions."
+        },
+        {
+          "id": "folder-picker-no-longer-crashes",
+          "kind": "fixed",
+          "title": "Choosing a folder no longer closes Ensemble",
+          "body": "On a Mac that couldn't show the folder picker, the app quit; now it says what went wrong."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.26",
       "date": "2026-12-18",
       "beta": true,
       "changes": [
-        {
-          "id": "agents-suggest-next-steps",
-          "kind": "new",
-          "title": "Agents suggest what to do next",
-          "body": "After a reply an agent can line up a few options under it: pick one with a click or ⌥1–4 and it's sent as your message."
-        },
         {
           "id": "threads-use-mac-apps-in-the-background",
           "kind": "new",
