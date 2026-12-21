@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.31",
+      "date": "2026-12-21",
+      "beta": true,
+      "changes": [
+        {
+          "id": "claude-opus-and-sonnet-5-6",
+          "kind": "new",
+          "title": "Opus 5.6 and Sonnet 5.6 for Claude Code",
+          "body": "Opus and Sonnet in the model menu now run Anthropic's 5.6 models."
+        },
+        {
+          "id": "claude-usage-credits",
+          "kind": "improved",
+          "title": "Claude usage credits in the usage popover",
+          "body": "Paid Claude credits show beside your plan limits, and logins with credits stay available once their included quota fills."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.29",
       "date": "2026-12-21",
       "beta": true,
