@@ -1,6 +1,31 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.29",
+      "date": "2026-12-21",
+      "beta": true,
+      "changes": [
+        {
+          "id": "agent-emoji-reactions",
+          "kind": "new",
+          "title": "Agents react to your messages with emojis",
+          "body": "Models can leave an emoji reaction on your message while they work or reply."
+        },
+        {
+          "id": "auto-delete-archived-sessions",
+          "kind": "new",
+          "title": "Archived sessions clean themselves up after 30 days",
+          "body": "Old archived sessions are deleted automatically after 30 days, configurable in Settings › Projects or the Archived header."
+        },
+        {
+          "id": "working-subthreads-stay-separate",
+          "kind": "improved",
+          "title": "Working sub-threads move into Working on their own",
+          "body": "When a sub-thread is working while its parent is idle, only the sub-thread moves into Working, with a live count on its parent in Sessions."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.27",
       "date": "2026-12-21",
       "beta": true,
