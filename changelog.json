@@ -1,6 +1,31 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.33",
+      "date": "2026-12-22",
+      "beta": true,
+      "changes": [
+        {
+          "id": "problems-agents-worked-around",
+          "kind": "new",
+          "title": "See what your agents had to work around",
+          "body": "When an agent hits something broken, like a bad package version or a flaky test, it logs it on the new Problems page with its workaround, and you can start a thread to fix it."
+        },
+        {
+          "id": "pictures-in-rows-to-click-through",
+          "kind": "improved",
+          "title": "Pictures in a chat sit in rows you can click through",
+          "body": "Open one and go on to the next without closing it."
+        },
+        {
+          "id": "to-do-page-removed",
+          "kind": "removed",
+          "title": "The To do page and /todo are gone",
+          "body": "Start a thread for work you want done, and copy any to-dos you still need before you update."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.32",
       "date": "2026-12-22",
       "beta": true,
