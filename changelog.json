@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.35",
+      "date": "2026-12-23",
+      "beta": true,
+      "changes": [
+        {
+          "id": "mac-apps-on-macos-27-3",
+          "kind": "fixed",
+          "title": "Let sessions use your Mac's apps on macOS 27.3",
+          "body": "Settings › Machines now leads you to macOS's new permission, and you can allow all your apps or only the ones you choose."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.34",
       "date": "2026-12-23",
       "beta": true,
