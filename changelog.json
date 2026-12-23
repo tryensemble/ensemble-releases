@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "0.3.3-beta.34",
+      "date": "2026-12-23",
+      "beta": true,
+      "changes": [
+        {
+          "id": "two-apps-from-one-domain",
+          "kind": "fixed",
+          "title": "Add two apps from the same domain",
+          "body": "The second one gets a name of its own, like \"Acme mail\" for mail.acme.dev, instead of being refused."
+        }
+      ]
+    },
+    {
       "version": "0.3.3-beta.33",
       "date": "2026-12-22",
       "beta": true,
